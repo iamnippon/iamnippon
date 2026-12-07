@@ -7,7 +7,7 @@
 
 <a href="https://iamnippon.dev"><img src="https://img.shields.io/badge/Portfolio-iamnippon.dev-764ba2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/nipponchy"><img src="https://img.shields.io/badge/LinkedIn-nipponchy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:nipponhere@gmail.com"><img src="https://img.shields.io/badge/Email-nipponhere@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:hello@iamnippon.dev"><img src="https://img.shields.io/badge/Email-hello@iamnippon.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://x.com/NipponChy"><img src="https://img.shields.io/badge/X-@NipponChy-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 
 <img src="https://img.shields.io/github/followers/iamnippon?label=Followers&style=flat-square&color=667eea&labelColor=1a1b26" alt="Followers"/>
