@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="./assets/header-animation.svg" alt="Nippon Chowdhury — Android Developer & AI-Focused Software Engineer" width="100%"/>
+<img src="./assets/header-animation.svg" alt="Nippon Chowdhury, CTO at Mindset, Android &amp; AI Engineer" width="100%"/>
 
-### Android Developer & AI-Focused Software Engineer 🇧🇩
+### CTO at [Mindset](https://bdmindset.com) · Android & AI Engineer 🇧🇩
 **Kotlin · clean architecture · on-device AI · free tools for developers**
 
 <a href="https://iamnippon.dev"><img src="https://img.shields.io/badge/Portfolio-iamnippon.dev-764ba2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/nipponchy"><img src="https://img.shields.io/badge/LinkedIn-nipponchy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:nipponhere@gmail.com"><img src="https://img.shields.io/badge/Email-nipponhere@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://x.com/iamnippon1"><img src="https://img.shields.io/badge/X-@iamnippon1-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+<a href="https://x.com/NipponChy"><img src="https://img.shields.io/badge/X-@NipponChy-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 
 <img src="https://img.shields.io/github/followers/iamnippon?label=Followers&style=flat-square&color=667eea&labelColor=1a1b26" alt="Followers"/>
 <img src="https://img.shields.io/github/stars/iamnippon?label=Stars&style=flat-square&color=764ba2&labelColor=1a1b26" alt="Stars"/>
@@ -18,8 +18,9 @@
 
 ## 👋 About me
 
-Full-Stack and Android developer **transitioning into AI systems engineering**. I build Kotlin Android apps with clean, MVVM-based architecture and connect them to real AI: LLM assistants, transformer models running **fully on-device**, and secure API backends. I'm now deepening my machine-learning fundamentals and preparing for **graduate-level research in applied AI** and deployable ML systems.
+**Chief Technology Officer at [Mindset](https://bdmindset.com)**, where I lead the company's technology and digital strategy. Hands-on, I'm a Full-Stack and Android engineer working in **AI systems engineering**. I build Kotlin Android apps with clean, MVVM-based architecture and connect them to real AI: LLM assistants, transformer models running **fully on-device**, and secure API backends. I'm now deepening my machine-learning fundamentals and preparing for **graduate-level research in applied AI** and deployable ML systems.
 
+- 💼 CTO at **Mindset**, leading technology and digital strategy
 - 🎓 B.Sc. in Computer Science, **University of the People**
 - 🐍 Python foundations: **Stanford Code in Place** (2019)
 - 🔭 Now: free, privacy-first AI tools that run on ordinary laptops and phones
@@ -85,6 +86,7 @@ Full-Stack and Android developer **transitioning into AI systems engineering**. 
 
 | | Role | Focus |
 |---|---|---|
+| 💼 | **Chief Technology Officer**: [Mindset](https://bdmindset.com) | Leads the company's technology and digital strategy |
 | 🧠 | **Full-Stack AI Systems Engineer**: independent | AI-integrated systems across mobile, web and Linux backends; secure API design and deployment |
 | 🤖 | **Applied AI Engineer**: independent projects | LLaMA in Android apps; DistilBERT fine-tuning and ONNX export for fast inference |
 | 📱 | **Edge AI & Transformer Deployment**: independent research | Privacy-first on-device transformers; model compression and latency on mobile CPUs |
