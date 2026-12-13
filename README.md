@@ -113,8 +113,6 @@ I'm **Nippon Chowdhury**, an Android & AI systems engineer from **Chattogram, Ba
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamnippon&hide_border=true&background=0D1117&stroke=667eea&ring=764ba2&fire=764ba2&currStreakLabel=764ba2&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak"/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=iamnippon&hide_border=true&bg_color=0D1117&color=c9d1d9&line=764ba2&point=667eea&area=true&area_color=764ba2&title_color=764ba2" alt="Contribution activity graph"/>
-
 </div>
 
 ## 🛤 Journey
