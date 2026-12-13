@@ -108,10 +108,10 @@ I'm **Nippon Chowdhury**, an Android & AI systems engineer from **Chattogram, Ba
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=iamnippon&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=764ba2&icon_color=667eea&text_color=c9d1d9" alt="Nippon Chowdhury's GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=iamnippon&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&hide_border=true&bg_color=0D1117&title_color=764ba2&icon_color=667eea&text_color=c9d1d9" alt="Nippon Chowdhury's GitHub stats"/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamnippon&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=764ba2&text_color=c9d1d9" alt="Top languages"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=iamnippon&hide_border=true&background=0D1117&stroke=667eea&ring=764ba2&fire=764ba2&currStreakLabel=764ba2&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=iamnippon&hide_border=true&background=0D1117&stroke=667eea&ring=764ba2&fire=764ba2&currStreakNum=f0f6fc&currStreakLabel=764ba2&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak"/>
 
 <img width="98%" src="./assets/activity-graph.svg" alt="Contribution activity over the last year"/>
 

@@ -21,9 +21,9 @@ OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 
 # palette (matches the profile README)
 BG = "#0D1117"
 GRID = "#1f2733"
-LINE = "#764ba2"
-LINE2 = "#667eea"
-MID = "#8b5cf6"
+LINE = "#a06ee0"
+LINE2 = "#7c8cff"
+MID = "#b18bff"
 GRIDV = "#161e29"
 BORDER = "#222c38"
 TEXT = "#c9d1d9"
@@ -108,8 +108,8 @@ def render(days, total):
     # area + line both follow the 7-day rolling average, so spikes never shoot off-canvas
     pts = " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in enumerate(smooth))
     area = f'<polygon points="{x(0):.1f},{base:.1f} {pts} {x(n-1):.1f},{base:.1f}" fill="url(#areaGrad)"/>'
-    glow = f'<polyline points="{pts}" fill="none" stroke="url(#lineGrad)" stroke-width="6" opacity="0.16" stroke-linejoin="round" stroke-linecap="round"/>'
-    line = f'<polyline points="{pts}" fill="none" stroke="url(#lineGrad)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>'
+    glow = f'<polyline points="{pts}" fill="none" stroke="url(#lineGrad)" stroke-width="7" opacity="0.22" stroke-linejoin="round" stroke-linecap="round"/>'
+    line = f'<polyline points="{pts}" fill="none" stroke="url(#lineGrad)" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>'
     ex, ey = x(n - 1), y(smooth[-1])
     dot = (f'<circle cx="{ex:.1f}" cy="{ey:.1f}" r="7" fill="{LINE2}" opacity="0.22"/>'
            f'<circle cx="{ex:.1f}" cy="{ey:.1f}" r="3.4" fill="{LINE2}"/>'
