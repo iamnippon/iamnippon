@@ -28,7 +28,7 @@ I'm **Nippon Chowdhury**, an Android & AI systems engineer from **Chattogram, Ba
 - 💼 **CTO at Mindset** (Chattogram) — leading technology and digital strategy; built [bdmindset.com](https://bdmindset.com)
 - 🔬 **Applied / edge AI** — LLaMA 3 assistants in Android, DistilBERT fine-tuned and exported to **ONNX** for on-device inference
 - 🧰 **Open-source developer tools** — free & offline AI coding setups, Linux voice typing (English + বাংলা)
-- 🎓 **B.S. Computer Science, _cum laude_ (GPA 3.63)**, University of the People · **Stanford Code in Place** (2019)
+- 🎓 **B.Sc Computer Science, _cum laude_ (GPA 3.63)**, University of the People · **Stanford Code in Place** (2019)
 - 🤝 Open to collaboration on Android / AI work and applied-ML research
 
 ## 🚀 Featured work
