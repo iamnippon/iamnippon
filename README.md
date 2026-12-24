@@ -1,13 +1,13 @@
 <!--
   Nippon Chowdhury — GitHub profile README
   Keywords: Android engineer, AI engineer, on-device AI, edge AI, Kotlin, Jetpack Compose,
-  LLM, DistilBERT, ONNX Runtime, LiteLLM, privacy-first, Bangladesh, CTO Mindset.
+  LLM, DistilBERT, ONNX Runtime, LiteLLM, privacy-first, Bangladesh, independent.
 -->
 <div align="center">
 
-<img src="./assets/header-animation.svg" alt="Nippon Chowdhury — CTO at Mindset, Android & AI Engineer" width="100%"/>
+<img src="./assets/header-animation.svg" alt="Nippon Chowdhury — Android & AI Systems Engineer" width="100%"/>
 
-### CTO at [Mindset](https://bdmindset.com) · Android & AI Systems Engineer 🇧🇩
+### Android & AI Systems Engineer 🇧🇩 · Independent
 **Kotlin · clean architecture · on-device AI · free, privacy-first tools for developers**
 
 <a href="https://iamnippon.dev"><img src="https://img.shields.io/badge/Portfolio-iamnippon.dev-764ba2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
@@ -23,9 +23,8 @@
 
 ## 👋 About me
 
-I'm **Nippon Chowdhury**, an Android & AI systems engineer from **Chattogram, Bangladesh**, and **CTO at [Mindset](https://bdmindset.com)**. I build Kotlin Android apps with clean, MVVM architecture and wire them to real AI — **LLM assistants and transformer models that run fully on-device** — behind secure API backends. I care about software that is **fast, private, and genuinely useful on ordinary hardware**, and I ship most of it as open source.
+I'm **Nippon Chowdhury**, an Android & AI systems engineer from **Chattogram, Bangladesh**, working independently. I build Kotlin Android apps with clean, MVVM architecture and wire them to real AI — **LLM assistants and transformer models that run fully on-device** — behind secure API backends. I care about software that is **fast, private, and genuinely useful on ordinary hardware**, and I ship most of it as open source.
 
-- 💼 **CTO at Mindset** (Chattogram) — leading technology and digital strategy; built [bdmindset.com](https://bdmindset.com)
 - 🔬 **Applied / edge AI** — LLaMA 3 assistants in Android, DistilBERT fine-tuned and exported to **ONNX** for on-device inference
 - 🧰 **Open-source developer tools** — free & offline AI coding setups, Linux voice typing (English + বাংলা)
 - 🎓 **B.Sc Computer Science, _cum laude_ (GPA 3.63)**, University of the People · **Stanford Code in Place** (2019)
@@ -123,7 +122,6 @@ I'm **Nippon Chowdhury**, an Android & AI systems engineer from **Chattogram, Ba
 
 | Year | Role / milestone | Focus |
 |---|---|---|
-| **2026** | **CTO**, [Mindset](https://bdmindset.com) (Chattogram) | Technology & digital strategy for an education group (IELTS, study-abroad, IT training); built bdmindset.com. Acting CTO Feb → CTO May |
 | **2026** | **Full-Stack & AI Systems Engineer** (independent) | AI products end to end: Android, web and Linux tooling; open-source voice typing and free-AI coding setups |
 | **2025** | **Applied AI Engineer** | LLaMA 3 as a conversational health assistant; DistilBERT fine-tuning → ONNX for fast on-device inference |
 | **2024** | **Edge AI & on-device models** (research) | Privacy-first transformers on phones; latency tuning for mobile CPUs |
